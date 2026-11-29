@@ -380,6 +380,21 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/ai-music-on-radio-odyssey.html',
     linkLabel: 'AI music on Radio Odyssey',
   },
+  'norah-rizzo': {
+    genre: 'Pop / alternative R&B / indie folk',
+    origin: 'Belgium',
+    since: 'December 2026',
+    photoAlt: 'Norah Rizzo lying on a rug, holding an old telephone receiver to her ear',
+    facts: [
+      "Norah Rizzo is an independent Belgian singer, songwriter and composer whose music blends pop, alternative R&B and indie folk; she writes and composes from what she feels and what she lives through.",
+      "\"Phoneless\", her second single, was released on 13 November 2026 (3 min 09); it follows \"You Said\", released in April 2026.",
+      "She confirmed in writing to Radio Odyssey that she holds all the rights to the track (composition, lyrics, recording and vocals) and used no AI tools, either for the vocals or for the music.",
+    ],
+    portrait: "Norah Rizzo is an independent Belgian artist: she sings, writes and composes. Her music sits where pop, alternative R&B and indie folk meet, and her songs start from something personal, from what she feels and what she goes through. After a first single, \"You Said\", released in April 2026, she released \"Phoneless\" on 13 November 2026, a 3 min 09 track that asks a question many of us ask ourselves without daring to answer it: how much room do we give our phones and social media? The song is about screens nibbling away at our days, and invites us to take back control of our time: put the phone down, disconnect for a while, to find ourselves again and get back to what matters. A subject of our time, carried by a personal voice and personal writing. The image that goes with the track carries the idea further: Norah Rizzo lies on an old rug, a telephone receiver from another era at her ear and a rotary phone resting on her, surrounded by records and books, including Eckhart Tolle's \"The Power of Now\" and two French essays on attention and screens, Bruno Patino's \"La civilisation du poisson rouge\" and \"La guerre de l'attention\". Norah Rizzo confirmed to us in writing that she holds all the rights to the track and made it without any artificial intelligence tools, either for the vocals or for the music. Radio Odyssey is happy to welcome her in its Discoveries playlist from 1 December 2026 with \"Phoneless\".",
+    why: "A pop song that invites you to look up from the screen: with \"Phoneless\", Norah Rizzo brings a sincere Belgian voice and a timely message to the station — a discovery to enjoy with your phone put away, from 1 December 2026.",
+    linkHref: '/en/feel-good-music-radio.html',
+    linkLabel: 'feel-good music radio',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise

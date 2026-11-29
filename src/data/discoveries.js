@@ -582,6 +582,29 @@ const FICHES = [
     linkHref: '/musique-et-intelligence-artificielle-radio-odyssey.html',
     linkLabel: 'musique et intelligence artificielle sur Radio Odyssey',
   },
+  {
+    slug: 'norah-rizzo',
+    name: 'Norah Rizzo',
+    genre: 'Pop / R&B alternatif / indie folk',
+    origin: 'Belgique',
+    active: true,
+    since: 'décembre 2026', // playlist Découvertes à partir du 1er décembre 2026 (Frédéric)
+    scarcity: 'quasi-absente',
+    tracks: ['Phoneless'],
+    // Visuel envoyé par Frédéric le 29 novembre 2026, recadré sur le visage. Pochette ou
+    // photo officielle : à confirmer — texte de remplacement neutre en attendant.
+    photo: '/assets/images/decouvertes/norah-rizzo.webp',
+    photoAlt: 'Norah Rizzo allongée sur un tapis, un combiné de téléphone ancien à l’oreille',
+    facts: [
+      "Norah Rizzo est une chanteuse, autrice et compositrice belge indépendante, dont la musique croise la pop, le R&B alternatif et l’indie folk ; elle écrit et compose à partir de ce qu’elle ressent et de ce qu’elle vit.",
+      "« Phoneless », son deuxième single, est sorti le 13 novembre 2026 (3 min 09) ; il fait suite à « You Said », paru en avril 2026.",
+      "Elle a confirmé par écrit à Radio Odyssey détenir tous les droits sur le titre (composition, texte, enregistrement et voix) et n’avoir eu recours à aucun outil d’IA, ni pour la voix ni pour la musique.",
+    ],
+    portrait: "Norah Rizzo est une artiste belge indépendante : elle chante, elle écrit et elle compose. Sa musique se tient au carrefour de la pop, du R&B alternatif et de l'indie folk, et ses chansons partent de l'intime, de ce qu'elle ressent et de ce qu'elle traverse. Après un premier single, « You Said », sorti en avril 2026, elle publie le 13 novembre 2026 « Phoneless », un titre de 3 min 09 qui pose une question que beaucoup se posent sans oser y répondre : quelle place laissons-nous à notre téléphone et aux réseaux sociaux ? La chanson parle des écrans qui grignotent nos journées, et invite à reprendre la main sur son temps : poser le téléphone, se déconnecter un moment, pour mieux se retrouver soi-même et revenir à l'essentiel. Un sujet de notre époque, porté par une voix et une écriture personnelles. Le visuel qui accompagne le titre prolonge l'idée : Norah Rizzo y apparaît allongée sur un tapis ancien, un combiné de téléphone d'un autre temps à l'oreille, un téléphone à cadran posé sur elle, au milieu de vinyles et de livres, dont « Le pouvoir du moment présent » d'Eckhart Tolle, « La civilisation du poisson rouge » de Bruno Patino et « La guerre de l'attention ». Norah Rizzo nous a confirmé par écrit détenir tous les droits sur le titre et l'avoir fait sans aucun outil d'intelligence artificielle, ni pour la voix ni pour la musique. Radio Odyssey est heureuse de l'accueillir dans sa playlist Découvertes à partir du 1er décembre 2026 avec « Phoneless ».",
+    why: "Une chanson pop qui invite à lever les yeux de l'écran : avec « Phoneless », Norah Rizzo apporte à l'antenne une voix belge sincère et un message dans l'air du temps — une découverte à écouter, téléphone posé, dès le 1er décembre 2026.",
+    linkHref: '/radio-pop-rnb-en-ligne.html',
+    linkLabel: 'radio pop et R&B en ligne',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).
