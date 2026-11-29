@@ -46,6 +46,8 @@ const schema = {
   // `sansOrigine` : l'« origine » affichée n'est pas un lieu (Sephra, §118) — ne pas
   // la déclarer comme lieu de fondation dans les données structurées.
   ...(artist.sansOrigine ? {} : { foundingLocation: artist.origin }),
+  // `cover` (§166) : pochette du premier titre diffusé, déclarée comme image de l'enregistrement.
+  ...(artist.cover ? { track: { '@type': 'MusicRecording', name: artist.tracks[0], image: `https://www.radio-odyssey.com${artist.cover}` } } : {}),
 };
 
 const statusSentence = artist.active
@@ -121,6 +123,8 @@ const faq = [
                 <span class="tag-pill">♪ {track}</span>
               ))}
             </div>
+            {/* Pochette facultative (§166), carrée, sous le titre diffusé ; styles en ligne (voir §137) */}
+            {artist.cover && <img src={artist.cover} alt={artist.coverAlt} width="160" height="160" loading="lazy" style="display:block;width:160px;height:160px;max-width:100%;object-fit:cover;border-radius:10px;margin-top:1rem;box-shadow:0 2px 10px rgba(0,0,0,.12);" />}
           </div>
 
           {/* Diffusion de Noël 2026 — encart à retirer le 4 janvier 2027 (voir DIFFUSION_NOEL) */}

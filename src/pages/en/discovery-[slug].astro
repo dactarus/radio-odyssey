@@ -53,6 +53,8 @@ const schema = {
   name: artist.name,
   genre: en.genre,
   ...(artist.sansOrigine ? {} : { foundingLocation: en.origin }),
+  // `cover` (§166) : pochette du premier titre diffusé, déclarée comme image de l'enregistrement.
+  ...(artist.cover ? { track: { '@type': 'MusicRecording', name: artist.tracks[0], image: `https://www.radio-odyssey.com${artist.cover}` } } : {}),
 };
 
 const statusSentence = artist.active
@@ -134,6 +136,8 @@ const faq = [
                 <span class="tag-pill">♪ {track}</span>
               ))}
             </div>
+            {/* Optional cover (§166), square, under the track played; inline styles (see §137) */}
+            {artist.cover && <img src={artist.cover} alt={en.coverAlt || artist.coverAlt} width="160" height="160" loading="lazy" style="display:block;width:160px;height:160px;max-width:100%;object-fit:cover;border-radius:10px;margin-top:1rem;box-shadow:0 2px 10px rgba(0,0,0,.12);" />}
           </div>
 
           {/* Christmas 2026 airplay — card to remove on 4 January 2027 (see DIFFUSION_NOEL) */}

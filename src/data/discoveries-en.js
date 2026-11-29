@@ -385,6 +385,7 @@ export const DISCOVERIES_EN = {
     origin: 'Belgium',
     since: 'December 2026',
     photoAlt: 'Norah Rizzo, official photo',
+    coverAlt: 'Cover of the single "Phoneless" by Norah Rizzo',
     facts: [
       "Norah Rizzo is an independent Belgian singer, songwriter and composer whose music blends pop, alternative R&B and indie folk; she writes and composes from what she feels and what she lives through.",
       "\"Phoneless\", her second single, was released on 13 November 2026 (3 min 09); it follows \"You Said\", released in April 2026.",

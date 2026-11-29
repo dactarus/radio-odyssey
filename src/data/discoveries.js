@@ -11,6 +11,10 @@
 // Pour ajouter une découverte : ajouter une entrée ici (aucune autre
 // édition de code nécessaire) — voir src/pages/decouverte-[slug].astro.
 //
+// `cover` / `coverAlt` (§166, facultatifs) : pochette du premier titre de `tracks`,
+// affichée en carré sous les titres diffusés. Ne pas l'utiliser quand la pochette
+// est déjà l'image ronde (`photo`) : on ne double pas le même visuel.
+//
 // `brouillon: true` (§156) : la fiche n'existe que dans l'aperçu local
 // (`npm run dev`, ou un build lancé avec BROUILLONS=1). Le build de production
 // — celui de Vercel — l'ignore entièrement : ni page française ni anglaise, ni
@@ -595,6 +599,8 @@ const FICHES = [
     // La pochette de « Phoneless » n'est pas affichée : le gabarit n'a qu'une image (§165).
     photo: '/assets/images/decouvertes/norah-rizzo-photo.webp',
     photoAlt: 'Norah Rizzo, photo officielle',
+    cover: '/assets/images/decouvertes/norah-rizzo-phoneless-pochette.webp',
+    coverAlt: 'Pochette du single « Phoneless » de Norah Rizzo',
     facts: [
       "Norah Rizzo est une chanteuse, autrice et compositrice belge indépendante, dont la musique croise la pop, le R&B alternatif et l’indie folk ; elle écrit et compose à partir de ce qu’elle ressent et de ce qu’elle vit.",
       "« Phoneless », son deuxième single, est sorti le 13 novembre 2026 (3 min 09) ; il fait suite à « You Said », paru en avril 2026.",
