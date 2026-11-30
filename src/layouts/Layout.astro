@@ -96,9 +96,11 @@ const SAME_AS = [
   // (§132 ; brief de nettoyage exécuté le 20 novembre, §135).
   'https://www.radio.net/s/odyssey',
   'https://mytuner-radio.com/fr/radio/radio-odyssey-512057/',
-  // Streema et RadioReg : vérifiés le 30 novembre 2026. Deezer retiré le même
-  // jour : adresse de recherche, interdite aux robots par le robots.txt de Deezer
-  // (le lien du pied de page reste, en attente de décision).
+  // Streema et RadioReg : vérifiés le 30 novembre 2026.
+  // ⚠️ Deezer ne doit JAMAIS revenir ici (décision de Frédéric, 30 novembre 2026,
+  // §167) : page de recherche interdite aux robots par le robots.txt de Deezer,
+  // sans valeur comme déclaration d'entité. Il reste au pied de page (Footer.astro),
+  // comme lien d'écoute pour les visiteurs.
   'https://streema.com/radios/Radio_Odyssey',
   'https://radioreg.net/organizations/radio%20odyssey',
 ];
