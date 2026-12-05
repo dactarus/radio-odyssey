@@ -26,6 +26,31 @@ const QUIZ_ACCUEIL = [
   { href: '/quiz-cette-annee-la-radio-odyssey.html', nom: 'Cette année-là', sous: "L'artiste est donné, à vous l'année" },
   { href: '/quiz-artiste-original-radio-odyssey.html', nom: 'Artiste original', sous: 'Cette reprise cache un original' },
 ];
+// FAQ de l'accueil — balisée FAQPage (§169, 4 décembre 2026, Frédéric).
+// Avant : accordéon écrit à la main, mi-français mi-anglais, sans balisage :
+// Google et les IA n'y voyaient pas de questions-réponses. Réponses reprises
+// en français seulement ; trois questions ajoutées, calquées sur celles des
+// aperçus IA de Google (même chantier que D77 côté Relax). La nuit d'Odyssey
+// est le fil Good Feeling (règle 3 du blueprint) : la question « avant de
+// dormir » renvoie honnêtement vers Radio Odyssey Relax.
+const LIEN = 'style="color:var(--ro-purple);font-weight:700;"';
+const FAQ_ACCUEIL = [
+  { q: 'Comment écouter Radio Odyssey ?', a: 'C’est simple : cliquez sur « Écouter en direct » en haut de la page, ou choisissez une plateforme ci-dessus.' },
+  { q: 'Quels genres de musique passent sur Radio Odyssey ?', a: 'Des années 80 aux hits d’aujourd’hui : remixes 80’s, dance, easy listening, nouveautés et séquences bien-être.' },
+  { q: 'Quelle radio écouter pour être de bonne humeur, sans pub ?', a: 'Radio Odyssey, La Positive Radio : une web radio associative, gratuite et sans publicité, qui ne diffuse que de la musique positive — hits des années 80 remixés, dance, easy listening et nouveautés. Les titres mélancoliques ou agressifs sont volontairement écartés : c’est un choix éditorial, pas un slogan.' },
+  { q: 'Y a-t-il des publicités ?', a: '<strong>Pas de pub, que la musique !</strong> Radio Odyssey est et restera sans publicité.' },
+  { q: 'Est-ce gratuit ?', a: '<strong>Absolument et pour toujours !</strong> Aucun centime à débourser.' },
+  { q: 'Existe-t-il une radio qui diffuse de la cohérence cardiaque ?', a: `Oui : Radio Odyssey diffuse des séquences guidées de cohérence cardiaque au rythme 5/5 (cinq secondes pour inspirer, cinq pour expirer), à heures fixes de 7 h à 19 h, en séances de trois minutes ou d’une minute. Elles sont préconisées par Elisabeth Bélot-Grimaud, docteure en psychologie cognitive. C’est une pratique de bien-être ; elle ne remplace pas un avis médical. <a href="/radio-coherence-cardiaque.html" ${LIEN}>Les horaires des séances →</a>` },
+  { q: 'Quelle radio écouter avant de dormir, sans pub ?', a: `Chacun écoute ce qu’il aime avant de dormir. Radio Odyssey, elle, reste positive et rythmée toute la nuit. Pour une musique douce, sans publicité ni message parlé de 23 h 10 à 7 h, sa station sœur Radio Odyssey Relax est pensée pour le soir et la nuit. <a href="https://relax.radio-odyssey.com/la-nuit.html" ${LIEN}>La nuit sur Radio Odyssey Relax →</a>` },
+  { q: 'Puis-je demander des chansons ?', a: 'Oui ! Envoyez vos demandes à <a href="mailto:odysseylaradio@gmail.com">odysseylaradio@gmail.com</a>.' },
+  { q: 'Comment soutenir Radio Odyssey ?', a: 'Partagez avec vos proches, restez à l’écoute, et suivez-nous sur les réseaux sociaux !' },
+];
+const FAQ_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQ_ACCUEIL.map((it) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: it.a } })),
+};
+
 const ogTitle = 'Radio Odyssey – Positive Web Radio';
 const ogDescription = "Web radio musicale positive en streaming 24h/24. Joyeuse, bien-être, gratuite.";
 ---
@@ -511,31 +536,14 @@ const ogDescription = "Web radio musicale positive en streaming 24h/24. Joyeuse,
           <h2>Tout ce que vous <span class="highlight">voulez savoir</span></h2>
         </div>
         <div class="accordion ro-accordion" id="faq">
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">Comment écouter Radio Odyssey ? / How to listen?</button></h2>
-            <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">C'est simple ! Cliquez sur "Écouter en Direct" en haut de la page ou choisissez une plateforme ci-dessus. <em>It's simple! Click "Listen Live" at the top or pick a platform above.</em></div></div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Quels genres de musique ? / What kind of music?</button></h2>
-            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Des années 80 aux hits d'aujourd'hui ! Remixes 80's, dance, easy listening, nouveautés et séquences bien-être. <em>From the 80s to today's hits — all genres, all good vibes!</em></div></div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">Y a-t-il des publicités ? / Are there ads?</button></h2>
-            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body"><strong>Pas de pub, que la musique !</strong> Radio Odyssey est et restera sans publicité. <em>No ads, just music!</em></div></div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">Puis-je demander des chansons ? / Can I request songs?</button></h2>
-            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Oui ! Envoyez vos demandes à <a href="mailto:odysseylaradio@gmail.com">odysseylaradio@gmail.com</a>. <em>Yes! Send requests by email.</em></div></div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5">Est-ce gratuit ? / Is it free?</button></h2>
-            <div id="f5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body"><strong>Absolument et pour toujours !</strong> Aucun centime à débourser. <em>Absolutely — free forever!</em></div></div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f6">Comment soutenir Radio Odyssey ? / How to support us?</button></h2>
-            <div id="f6" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Partagez avec vos proches, restez à l'écoute, et suivez-nous sur les réseaux sociaux ! <em>Share with friends, stay tuned, follow us on social media!</em></div></div>
-          </div>
+          {FAQ_ACCUEIL.map((item, i) => (
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class={`accordion-button ${i === 0 ? '' : 'collapsed'}`} type="button" data-bs-toggle="collapse" data-bs-target={`#f${i + 1}`}>{item.q}</button></h3>
+              <div id={`f${i + 1}`} class={`accordion-collapse collapse ${i === 0 ? 'show' : ''}`} data-bs-parent="#faq"><div class="accordion-body" set:html={item.a} /></div>
+            </div>
+          ))}
         </div>
+        <script type="application/ld+json" is:inline set:html={JSON.stringify(FAQ_SCHEMA)} />
       </div>
     </div>
   </div>

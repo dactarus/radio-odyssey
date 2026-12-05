@@ -5,6 +5,14 @@ import PageHero from '../components/PageHero.astro';
 import Sidebar from '../components/Sidebar.astro';
 import DayScheduleNav from '../components/DayScheduleNav.astro';
 import RenvoiRelax from '../components/RenvoiRelax.astro';
+import FAQBlock from '../components/FAQBlock.astro';
+
+// §169 (4 décembre 2026, Frédéric) : questions des aperçus IA. La nuit d'Odyssey
+// est le fil Good Feeling (règle 3) : « avant de dormir » renvoie vers Relax.
+const faq = [
+  { q: 'Quelle radio écouter avant de dormir, sans pub ?', a: `Chacun écoute ce qu’il aime avant de dormir. Radio Odyssey, elle, reste positive et rythmée toute la nuit avec le fil Good Feeling. Pour une musique douce, sans publicité ni message parlé de 23 h 10 à 7 h, sa station sœur Radio Odyssey Relax est pensée pour le soir et la nuit. <a href="https://relax.radio-odyssey.com/la-nuit.html" style="color:var(--ro-purple);font-weight:700;">La nuit sur Radio Odyssey Relax →</a>` },
+  { q: 'Y a-t-il des séquences de cohérence cardiaque la nuit sur Radio Odyssey ?', a: `Non : la dernière séance de la journée passe à 19 h. Entre 21 h et 6 h, l’antenne diffuse le fil Good Feeling, une musique positive et non-stop. <a href="/radio-coherence-cardiaque.html" style="color:var(--ro-purple);font-weight:700;">Les horaires des séances →</a>` },
+];
 ---
 <Layout
   lang="fr"
@@ -66,6 +74,8 @@ import RenvoiRelax from '../components/RenvoiRelax.astro';
             href="https://relax.radio-odyssey.com/la-nuit.html"
             libelle="Découvrir la nuit sur Radio Odyssey Relax"
           />
+
+          <FAQBlock items={faq} idPrefix="nuit" />
 
           <div class="page-cta-bar">
             <h3>Prolongez la bonne humeur toute la nuit</h3>
