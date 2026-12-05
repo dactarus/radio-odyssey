@@ -396,6 +396,22 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/feel-good-music-radio.html',
     linkLabel: 'feel-good music radio',
   },
+  'alvy-zame': {
+    genre: 'Afro-pop',
+    origin: 'Congo (based in France)',
+    since: 'December 2026',
+    photoAlt: 'Alvy Zamé, official photo',
+    coverAlt: 'Cover of the single "Je fais comme je peux (Clotaire)" by Alvy Zamé',
+    facts: [
+      "Alvy Zamé is a singer-songwriter from Congo who has lived in France since 2002; his music brings pop, African music and urban influences together, built around the guitar.",
+      "The French public discovered him in 2015 on the fourth season of The Voice (France), where he reached the quarter-finals with his Lingala version of Asaf Avidan's \"One Day\"; his first album, \"Toucher les étoiles\", came out in 2018.",
+      "His team confirmed in writing to Radio Odyssey that he holds the rights to the track and used no artificial intelligence tools.",
+    ],
+    portrait: "Born in Congo, Alvy Zamé came to France in 2002 to join his mother and his three sisters. In 2006, when his father died, he discovered that his father had played the guitar: it was a turning point. He taught himself, listening to Bob Marley, Tracy Chapman and Keziah Jones, and music became a link to his own story. He joined the French army in 2011 and, three years later, during a mission in Jordan, decided to devote his life to music. In 2015 the French public discovered him on the fourth season of The Voice, where he reached the quarter-finals with a version of Asaf Avidan's \"One Day\" sung in Lingala. His first album, \"Toucher les étoiles\" (\"Touching the Stars\"), came out in 2018, made with Matthieu Mendès: bright music between pop energy, African rhythms and urban sounds. He then founded his own label, Höpi Täwa, and carried on as an independent artist with songs such as \"Paradis Bleu\" (with Soleïa), \"Caravane\", \"LUEUR\" and \"En Profondeur\" (with BSF). His team confirmed to us in writing that he holds the rights to \"Je fais comme je peux (Clotaire)\" and that no artificial intelligence tools were used. Radio Odyssey welcomes him in its Discoveries playlist from 7 December 2026.",
+    why: "Warm Afro-pop carried by the guitar and a voice that moved the whole of France: with \"Je fais comme je peux (Clotaire)\", Alvy Zamé brings some welcome sunshine to the station in the middle of December.",
+    linkHref: '/en/feel-good-music-radio.html',
+    linkLabel: 'feel-good music radio',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise

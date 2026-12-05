@@ -611,6 +611,35 @@ const FICHES = [
     linkHref: '/radio-pop-rnb-en-ligne.html',
     linkLabel: 'radio pop et R&B en ligne',
   },
+  {
+    slug: 'alvy-zame',
+    name: 'Alvy Zamé',
+    genre: 'Afro-pop',
+    origin: 'Congo (installé en France)',
+    active: true,
+    since: 'décembre 2026', // playlist Découvertes à partir du 7 décembre 2026 (Frédéric)
+    // Connu par The Voice 2015 : des informations existent ailleurs, la fiche ne
+    // revendique donc pas d'être l'une des rares sources (§170).
+    scarcity: 'partielle',
+    tracks: ['Je fais comme je peux (Clotaire)'],
+    // Faits : kit presse (Studio Madeleine) et mail de l'équipe Mez'Harmonie du
+    // 5 décembre 2026 (droits confirmés, diffusion et présentation autorisées, pas d'IA).
+    // Date de sortie du single inconnue : ne pas en écrire.
+    // Photo officielle envoyée avec le mail, recadrée sur le visage — © Studio Madeleine.
+    photo: '/assets/images/decouvertes/alvy-zame-photo.webp',
+    photoAlt: 'Alvy Zamé, photo officielle',
+    cover: '/assets/images/decouvertes/alvy-zame-je-fais-comme-je-peux-pochette.webp',
+    coverAlt: 'Pochette du single « Je fais comme je peux (Clotaire) » d’Alvy Zamé',
+    facts: [
+      "Alvy Zamé est un auteur-compositeur-interprète originaire du Congo, installé en France depuis 2002 ; sa musique fait dialoguer la pop, les musiques africaines et des influences urbaines, autour de la guitare.",
+      "Le grand public l’a découvert en 2015 dans la quatrième saison de The Voice, où il a atteint les quarts de finale avec sa reprise en lingala de « One Day » d’Asaf Avidan ; son premier album, « Toucher les étoiles », est sorti en 2018.",
+      "Son entourage a confirmé par écrit à Radio Odyssey qu’il détient les droits sur le titre et n’a eu recours à aucun outil d’intelligence artificielle.",
+    ],
+    portrait: "Originaire du Congo, Alvy Zamé arrive en France en 2002 pour rejoindre sa mère et ses trois sœurs. En 2006, à la disparition de son père, il découvre que celui-ci jouait de la guitare : c'est le déclic. Il apprend seul, en écoutant Bob Marley, Tracy Chapman et Keziah Jones, et la musique devient un lien avec son histoire. Engagé dans l'armée de terre en 2011, il décide trois ans plus tard, au cours d'une mission en Jordanie, de consacrer sa vie à la musique. En 2015, le grand public le découvre dans la quatrième saison de The Voice, où il atteint les quarts de finale avec une reprise de « One Day » d'Asaf Avidan qu'il chante en lingala. Son premier album, « Toucher les étoiles », paraît en 2018, réalisé avec Matthieu Mendès : une musique lumineuse, entre énergie pop, rythmes africains et sonorités urbaines. Il crée ensuite son propre label, Höpi Täwa, et poursuit son chemin en indépendant avec des titres comme « Paradis Bleu » (avec Soleïa), « Caravane », « LUEUR » et « En Profondeur » (avec BSF). Son entourage nous a confirmé par écrit qu'il détient les droits sur « Je fais comme je peux (Clotaire) » et qu'aucun outil d'intelligence artificielle n'a été utilisé. Radio Odyssey l'accueille dans sa playlist Découvertes à partir du 7 décembre 2026.",
+    why: "Une afro-pop chaleureuse portée par la guitare et une voix qui a ému la France entière : avec « Je fais comme je peux (Clotaire) », Alvy Zamé apporte à l'antenne un soleil bienvenu en plein mois de décembre.",
+    linkHref: '/radio-pop-rnb-en-ligne.html',
+    linkLabel: 'radio pop et R&B en ligne',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).
