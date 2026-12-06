@@ -412,6 +412,22 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/feel-good-music-radio.html',
     linkLabel: 'feel-good music radio',
   },
+  'dj-stan-b': {
+    genre: 'Soul / R&B',
+    origin: 'Switzerland (Geneva)',
+    since: 'December 2026',
+    photoAlt: 'DJ Stan B, portrait',
+    coverAlt: 'Cover of "Never Give Up" by DJ Stan B',
+    facts: [
+      "DJ Stan B is an independent DJ and artist from Geneva: he discovered the energy of the dance floor in Geneva's clubs, and is coming back to making music after more than thirty years away from it.",
+      "He told Radio Odyssey of his own accord that he writes the lyrics and sets the artistic direction; the music and the vocals are created with the help of artificial intelligence.",
+      "\"Never Give Up (Soul Remix)\" was released on 7 September 2026 (3 min 50); it is one of the versions of \"Never Give Up\", which also gives its name to a 21-track album.",
+    ],
+    portrait: "DJ Stan B is an independent artist with roots in Geneva. His story began in the clubs of Geneva, where he discovered the energy of the dance floor. After more than thirty years away from music, he is coming back to what has always been part of him: creating. \"I'm not trying to recreate the past. I'm creating what comes next,\" he writes. His world takes in deep house, techno, R&B, soul, Latin sounds and Afro house. \"Never Give Up\" opens this new chapter: the song exists in several versions (techno, R&B, soul), as well as in Spanish (\"Nunca te rindas\") and in French (\"N'abandonne jamais\"), and gives its name to a 21-track album. The version Radio Odyssey plays, the \"Soul Remix\", released on 7 September 2026 (3 min 50), is about what gets us moving again when the body slows down: a breath, a step, another try, carried by an expressive female voice and a warm soul groove. He explained his way of working to Radio Odyssey of his own accord, after reading what the station says about artificial intelligence: he writes the lyrics and sets the artistic direction, and both the music and the vocals are created with the help of AI. Radio Odyssey says so here, as it does for every Discovery concerned, and adds the label (IA) after his name on air. Radio Odyssey welcomes him in its Discoveries playlist from 8 December 2026 with \"Never Give Up (Soul Remix)\".",
+    why: "A warm soul groove and a message that makes you want to get back up: with \"Never Give Up (Soul Remix)\", DJ Stan B brings the drive of a fresh start to the station, and is fully open about how he creates.",
+    linkHref: '/en/ai-music-on-radio-odyssey.html',
+    linkLabel: 'AI music on Radio Odyssey',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise

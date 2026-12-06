@@ -640,6 +640,33 @@ const FICHES = [
     linkHref: '/radio-pop-rnb-en-ligne.html',
     linkLabel: 'radio pop et R&B en ligne',
   },
+  {
+    slug: 'dj-stan-b',
+    name: 'DJ Stan B',
+    genre: 'Soul / R&B',
+    origin: 'Suisse (Genève)',
+    active: true,
+    since: 'décembre 2026', // playlist Découvertes à partir du 8 décembre 2026 (Frédéric)
+    // ⚠️ Droits (§171) : questionnaire envoyé, réponse EN ATTENTE — ne rien écrire
+    // sur les droits avant cette réponse.
+    // ⚠️ Volontairement absents (§171) : les éléments personnels de son mail qui ne
+    // figurent pas sur son site (prénom compris) — rien sans son accord.
+    scarcity: 'quasi-absente',
+    tracks: ['Never Give Up (Soul Remix)'],
+    photo: '/assets/images/decouvertes/dj-stan-b-photo.webp',
+    photoAlt: 'DJ Stan B, portrait',
+    cover: '/assets/images/decouvertes/dj-stan-b-never-give-up-pochette.webp',
+    coverAlt: 'Pochette de « Never Give Up » de DJ Stan B',
+    facts: [
+      "DJ Stan B est un DJ et artiste indépendant genevois : il a découvert l’énergie du dancefloor dans les clubs de Genève, et revient à la création musicale après plus de trente ans loin de la musique.",
+      "Il a déclaré de lui-même à Radio Odyssey écrire les paroles et définir la direction artistique ; la musique et les voix sont créées avec l’aide de l’intelligence artificielle.",
+      "« Never Give Up (Soul Remix) » est sorti le 7 septembre 2026 (3 min 50) ; c’est l’une des versions de « Never Give Up », qui donne aussi son nom à un album de 21 titres.",
+    ],
+    portrait: "DJ Stan B est un artiste indépendant aux racines genevoises. Son histoire a commencé dans les clubs de Genève, où il a découvert l'énergie du dancefloor. Après plus de trente ans loin de la musique, il revient à ce qui a toujours fait partie de lui : créer. « Je ne cherche pas à recréer le passé. Je crée la suite », écrit-il. Son univers passe par la deep house, la techno, le R&B, la soul, les sonorités latines et l'afro house. « Never Give Up » ouvre ce nouveau chapitre : le titre existe en plusieurs versions (techno, R&B, soul), ainsi qu'en espagnol (« Nunca te rindas ») et en français (« N'abandonne jamais »), et donne son nom à un album de 21 titres. La version que diffuse Radio Odyssey, le « Soul Remix », sorti le 7 septembre 2026 (3 min 50), parle de ce qui nous remet en mouvement quand le corps ralentit : un souffle, un pas, un nouvel essai, porté par une voix féminine expressive et un groove soul chaleureux. Sa façon de travailler, il l'a exposée de lui-même à Radio Odyssey, après avoir lu ce que la station dit de l'intelligence artificielle : il écrit les paroles et définit la direction artistique, et la musique comme les voix sont créées avec l'aide de l'IA. Radio Odyssey le dit ici, comme pour chaque Découverte concernée, et fait suivre son nom de la mention (IA) à l'antenne. Radio Odyssey l'accueille dans sa playlist Découvertes à partir du 8 décembre 2026 avec « Never Give Up (Soul Remix) ».",
+    why: "Un groove soul chaleureux et un message qui donne envie de se relever : avec « Never Give Up (Soul Remix) », DJ Stan B apporte à l'antenne l'élan d'un nouveau départ, en toute transparence sur sa façon de créer.",
+    linkHref: '/musique-et-intelligence-artificielle-radio-odyssey.html',
+    linkLabel: 'musique et intelligence artificielle sur Radio Odyssey',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).
