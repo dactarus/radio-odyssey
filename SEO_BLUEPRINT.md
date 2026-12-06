@@ -5246,6 +5246,8 @@ Décision de Frédéric (D68 côté Relax) : **Odyssey garde « radio cohérence
 
 **Règle appliquée** : seul ce que l'artiste dit publiquement sur son site entre dans la fiche ; les éléments personnels confiés dans son mail n'y figurent pas sans son accord, prénom compris (Frédéric : ne pas le mettre). ⚠️ Dépôt public : ne pas les consigner non plus dans ce journal ni dans le code. **Droits** : questionnaire envoyé, réponse en attente — rien n'est écrit sur les droits (même règle que pour JYUN, §158). Sa proposition de présenter Radio Odyssey sur son site relève de la réponse de Frédéric, hors fiche.
 
+**Même jour, toutes les fiches Découvertes** (Frédéric) : l'intitulé au-dessus des titres diffusés « Extrait réel de la programmation de Radio Odyssey : » devient « Programmé sur Radio Odyssey : » ; côté anglais, « Taken from the real Radio Odyssey schedule: » devient « Played on Radio Odyssey: » (29 fiches FR, 26 EN). DJ Stan B prépare un article sur Radio Odyssey : lien à ajouter quand il sera publié.
+
 **Images** : portrait (`dj-stan-b-photo.webp`) et pochette de « Never Give Up » en emplacement `cover` (`dj-stan-b-never-give-up-pochette.webp`), 480 px.
 
 **Contrôles** : build sans erreur ; sitemap entièrement présent dans `dist/`, aucun `noindex` ; aucun lien interne cassé ; aucun `<title>` de moins de trois mots ; aucune règle de `vercel.json` sur les deux adresses ; `hreflang` FR ↔ EN ; fiche sur les deux hubs et les deux accueils.
