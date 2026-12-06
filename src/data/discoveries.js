@@ -667,6 +667,32 @@ const FICHES = [
     linkHref: '/musique-et-intelligence-artificielle-radio-odyssey.html',
     linkLabel: 'musique et intelligence artificielle sur Radio Odyssey',
   },
+  {
+    slug: 'les-2-poles',
+    name: 'Les 2 Pôles',
+    genre: 'Électro-house mélodique',
+    origin: 'France (Nord)',
+    active: true,
+    since: 'décembre 2026', // playlist Découvertes à partir du 8 décembre 2026 (Frédéric)
+    // Faits : mail et dossier de presse du duo (décembre 2026), questionnaire rempli
+    // par écrit (droits, autorisations, aucune IA générative). Vérifié : vidéo YouTube
+    // de « You » mise en ligne le 5 avril 2026. Presse et radios citées non trouvées
+    // en ligne : attribuées au duo. Téléphone et e-mail du dossier : jamais ici (§172).
+    scarcity: 'quasi-absente',
+    tracks: ['You'],
+    // Pas de photo ni de pochette : logo du duo, recadré sur les deux personnages.
+    photo: '/assets/images/decouvertes/les-2-poles-logo.webp',
+    photoAlt: 'Logo du duo Les 2 Pôles : une chanteuse au micro et un musicien au clavier',
+    facts: [
+      "Les 2 Pôles est un duo indépendant d’électro-house originaire du Nord de la France : Célestine apporte sa voix et son interprétation, Vivien compose et produit, et le duo construit ses titres à deux, de la composition à la production finale.",
+      "« You », production électro-house mélodique, a été mis en ligne sur leur chaîne YouTube le 5 avril 2026 ; selon le duo, le titre est en rotation Découverte sur F.Hits, et leurs titres passent aussi sur MondoSonic.",
+      "Le duo a confirmé par écrit à Radio Odyssey détenir les droits sur le titre (composition, paroles, enregistrement et voix) et n’avoir eu recours à aucun outil d’IA générative, ni pour la musique, ni pour les voix, ni pour les paroles.",
+    ],
+    portrait: "Les 2 Pôles, ce sont deux musiciens du Nord de la France réunis autour de l'électro-house. Célestine chante et interprète, Vivien compose et produit, et chaque titre se construit à deux, de la composition aux prises de voix jusqu'à la production finale ; environ la moitié de leurs morceaux sont portés par la voix de Célestine. Le duo développe son univers à travers des productions originales, des clips et des contenus publiés sur les plateformes et les réseaux sociaux. Le clip de « Stars », sorti le 30 octobre 2026, met en valeur les paysages des Flandres, auxquels ils sont attachés. « You », mis en ligne le 5 avril 2026, est une production électro-house mélodique qui leur tient particulièrement à cœur. Selon le duo, le titre est en rotation Découverte sur F.Hits, leurs morceaux passent sur MondoSonic, et leur musique a aussi été diffusée au Dickens, à Saint-Omer. Leur chaîne YouTube dépasse les 5 000 abonnés, et ils indiquent avoir fait l'objet d'articles dans La Voix du Nord, L'Indicateur des Flandres, Le Journal des Flandres et L'Indépendant du Pas-de-Calais. Ils nous ont confirmé par écrit détenir les droits sur « You » et l'avoir créé sans aucune intelligence artificielle générative, ni pour la musique, ni pour les voix, ni pour les paroles. Un duo du Nord sur une radio née dans le Pas-de-Calais : Radio Odyssey est heureuse de les accueillir dans sa playlist Découvertes à partir du 8 décembre 2026 avec « You ».",
+    why: "Une électro-house mélodique, fabriquée à deux et tournée vers le dancefloor : avec « You », Les 2 Pôles apportent à l'antenne l'énergie d'un duo du Nord qui avance à son rythme — une découverte de chez nous.",
+    linkHref: '/radio-dance-electro-en-ligne.html',
+    linkLabel: 'radio dance et électro en ligne',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).

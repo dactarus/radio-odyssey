@@ -428,6 +428,21 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/ai-music-on-radio-odyssey.html',
     linkLabel: 'AI music on Radio Odyssey',
   },
+  'les-2-poles': {
+    genre: 'Melodic electro house',
+    origin: 'France (North)',
+    since: 'December 2026',
+    photoAlt: 'Logo of the duo Les 2 Pôles: a singer at the microphone and a musician at the keyboard',
+    facts: [
+      "Les 2 Pôles is an independent electro house duo from the north of France: Célestine brings her voice and her performance, Vivien composes and produces, and the duo builds its tracks together, from composition to final production.",
+      "\"You\", a melodic electro house production, was posted on their YouTube channel on 5 April 2026; according to the duo, the track is in Discovery rotation on F.Hits, and their songs are also played on MondoSonic.",
+      "The duo confirmed in writing to Radio Odyssey that they hold the rights to the track (composition, lyrics, recording and vocals) and used no generative AI tools, whether for the music, the vocals or the lyrics.",
+    ],
+    portrait: "Les 2 Pôles (\"The 2 Poles\") are two musicians from the north of France brought together by electro house. Célestine sings and performs, Vivien composes and produces, and every track is built by the two of them, from composition and vocal takes to final production; around half of their songs are carried by Célestine's voice. The duo develops its world through original productions, music videos and content published on streaming platforms and social media. The video for \"Stars\", released on 30 October 2026, showcases the landscapes of French Flanders, a region they are attached to. \"You\", posted on 5 April 2026, is a melodic electro house production that is particularly close to their hearts. According to the duo, the track is in Discovery rotation on F.Hits, their songs are played on MondoSonic, and their music has also been played at the Dickens in Saint-Omer. Their YouTube channel has more than 5,000 subscribers, and they say they have been covered in the regional press: La Voix du Nord, L'Indicateur des Flandres, Le Journal des Flandres and L'Indépendant du Pas-de-Calais. They confirmed to us in writing that they hold the rights to \"You\" and made it without any generative artificial intelligence, whether for the music, the vocals or the lyrics. A duo from the north of France on a station born in the Pas-de-Calais: Radio Odyssey is happy to welcome them in its Discoveries playlist from 8 December 2026 with \"You\".",
+    why: "Melodic electro house, made by two and built for the dance floor: with \"You\", Les 2 Pôles bring the energy of a duo from the north of France to the station — a discovery from close to home.",
+    linkHref: '/en/feel-good-music-radio.html',
+    linkLabel: 'feel-good music radio',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise
