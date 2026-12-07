@@ -443,6 +443,22 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/feel-good-music-radio.html',
     linkLabel: 'feel-good music radio',
   },
+  'lizro': {
+    genre: 'Christmas pop (webtoon soundtrack)',
+    origin: 'South Korea',
+    since: 'December 2026',
+    photoAlt: 'LIZRO, black-and-white portrait',
+    coverAlt: 'Cover of "Anymore (Christmas Ver.)" by LIZRO: two drawn sweethearts, a Santa hat and a reindeer-antler headband',
+    facts: [
+      "LIZRO is an independent South Korean singer-songwriter; he describes himself as a member of KOMCA, the Korea Music Copyright Association, and has been releasing music since 2017 (first EP, \"Blue Peter\").",
+      "\"Anymore (Christmas Ver.)\" is the Christmas version of \"Anymore\", a song from the soundtrack of the Korean webtoon \"Love Revolution\" (연애혁명); it was released on 17 December 2025 and runs 3 min 16.",
+      "He confirmed in writing to Radio Odyssey that he holds all rights to the track (composition, lyrics, recording, vocals) and used no AI tools, whether for the vocals, the music or the lyrics.",
+    ],
+    portrait: "LIZRO is an independent singer-songwriter from South Korea. He has been releasing music since 2017: a first EP, \"Blue Peter\", then a run of singles, including the \"Dream\" series in 2020, and the EP \"Airplane Mode\" in 2024. Several of his songs go with webtoons, the Korean comics published online and read on phones, such as \"Questism\" in 2025 and above all \"Love Revolution\" (연애혁명), published on Naver Webtoon from 2013 to 2023 and adapted into a series in 2020. His songs \"Dilemma\" (2021) and \"Anymore\" (2023) are on its soundtrack. In December 2025, he released a Christmas version of \"Anymore\", with a drawn cover: two sweethearts, a Santa hat and a reindeer-antler headband. He describes himself as a member of KOMCA, the Korean society that manages the rights of songwriters and composers. He confirmed to us in writing that he holds all rights to the track and used no artificial intelligence, whether for the vocals, the music or the lyrics. We were able to check on Apple Music his discography since 2017, the release of \"Anymore (Christmas Ver.)\" on 17 December 2025 and its length (3 min 16). Radio Odyssey welcomes him in its Christmas programming with \"Anymore (Christmas Ver.)\".",
+    why: "A Christmas song from South Korea, written and sung by an independent artist: with \"Anymore (Christmas Ver.)\", LIZRO brings a colour from far away to the station's Christmas selection — a discovery to enjoy over the holidays.",
+    linkHref: '/en/feel-good-music-radio.html',
+    linkLabel: 'feel-good music radio',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise

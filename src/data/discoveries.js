@@ -695,6 +695,35 @@ const FICHES = [
     linkHref: '/radio-dance-electro-en-ligne.html',
     linkLabel: 'radio dance et électro en ligne',
   },
+  {
+    slug: 'lizro',
+    name: 'LIZRO',
+    genre: 'Pop de Noël (bande originale de webtoon)',
+    origin: 'Corée du Sud',
+    active: true,
+    since: 'décembre 2026', // playlist Noël, en Découverte, du 9 décembre 2026 au 3 janvier 2027 (Frédéric)
+    // Faits : mail de l'artiste (questionnaire rempli par écrit : droits, autorisation,
+    // aucune IA) ; vérifié sur Apple Music (discographie depuis 2017, sortie du titre
+    // le 17 décembre 2025, 3 min 16) et Wikipédia (webtoon « Love Revolution »).
+    // Membre de la KOMCA : non vérifié, attribué à l'artiste (§174).
+    scarcity: 'quasi-absente',
+    tracks: ['Anymore (Christmas Ver.)'],
+    noel: true, // mention « Diffusion de Noël » (DIFFUSION_NOEL, plus bas) — à retirer le 4 janvier 2027
+    noelDebut: '2026-12-09',
+    photo: '/assets/images/decouvertes/lizro-photo.webp',
+    photoAlt: 'LIZRO, portrait en noir et blanc',
+    cover: '/assets/images/decouvertes/lizro-anymore-christmas-pochette.webp',
+    coverAlt: 'Pochette de « Anymore (Christmas Ver.) » de LIZRO : deux amoureux dessinés, un bonnet de Père Noël et un serre-tête à bois de renne',
+    facts: [
+      "LIZRO est un auteur-compositeur-interprète indépendant sud-coréen ; il se présente comme membre de la KOMCA, la société coréenne de gestion des droits d’auteur, et publie sa musique depuis 2017 (premier EP, « Blue Peter »).",
+      "« Anymore (Christmas Ver.) » est la version de Noël d’« Anymore », chanson de la bande originale du webtoon coréen « Love Revolution » (연애혁명) ; elle est sortie le 17 décembre 2025 et dure 3 min 16.",
+      "Il a confirmé par écrit à Radio Odyssey détenir tous les droits sur le titre (composition, paroles, enregistrement, chant) et n’avoir eu recours à aucun outil d’IA, ni pour le chant, ni pour la musique, ni pour les paroles.",
+    ],
+    portrait: "LIZRO est un auteur-compositeur-interprète indépendant de Corée du Sud. Il publie sa musique depuis 2017 : un premier EP, « Blue Peter », puis une série de singles, dont le cycle des « Dream » en 2020, et l'EP « Airplane Mode » en 2024. Plusieurs de ses chansons accompagnent des webtoons, ces bandes dessinées coréennes publiées en ligne et lues sur téléphone, comme « Questism » en 2025 et surtout « Love Revolution » (연애혁명), publié sur Naver Webtoon de 2013 à 2023 et adapté en série en 2020. Ses titres « Dilemma » (2021) et « Anymore » (2023) figurent sur la bande originale de ce dernier. En décembre 2025, il a sorti une version de Noël d'« Anymore », à la pochette dessinée : deux amoureux, un bonnet de Père Noël et un serre-tête à bois de renne. Il se présente comme membre de la KOMCA, la société coréenne qui gère les droits des auteurs et compositeurs. Il nous a confirmé par écrit détenir tous les droits sur le titre et n'avoir utilisé aucune intelligence artificielle, ni pour le chant, ni pour la musique, ni pour les paroles. Nous avons pu vérifier sur Apple Music sa discographie depuis 2017, la sortie d'« Anymore (Christmas Ver.) » le 17 décembre 2025 et sa durée (3 min 16). Radio Odyssey l'accueille dans sa programmation de Noël avec « Anymore (Christmas Ver.) ».",
+    why: "Une chanson de Noël venue de Corée du Sud, écrite et chantée par un artiste indépendant : avec « Anymore (Christmas Ver.) », LIZRO apporte à la sélection de Noël de l'antenne une couleur venue de loin — une découverte à écouter pendant les fêtes.",
+    linkHref: '/radio-pop-en-ligne.html',
+    linkLabel: 'radio pop en ligne',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).
@@ -717,9 +746,13 @@ export const HEURES_DECOUVERTES_TEXTE_EN = liste(HEURES_DECOUVERTES.map(([h, m])
 // bloc, les `noel: true` des fiches et l'encart dans les deux gabarits
 // (decouverte-[slug].astro, en/discovery-[slug].astro). Filet de sécurité :
 // passé `fin`, l'encart disparaît de lui-même au build suivant.
+// Chaque fiche peut porter `noelDebut` (AAAA-MM-JJ) quand elle entre dans la
+// playlist après le 28 novembre (LIZRO, 9 décembre, §174).
+const NOEL_DEBUT_DEFAUT = '2026-11-28';
+const dateNoel = (iso, locale) => new Date(`${iso}T12:00:00+01:00`).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' });
 export const DIFFUSION_NOEL = {
   fin: '2027-01-04',
-  texte: "À partir du 28 novembre 2026, ce titre est diffusé dans la playlist Noël de Radio Odyssey, en tant que Découverte : un titre Découverte par heure, en début d'heure, juste après la séquence de cohérence cardiaque.",
-  texteEn: 'From 28 November 2026, this song is played in the Radio Odyssey Christmas playlist as a Discovery: one Discovery track every hour, at the top of the hour, right after the heart coherence breathing sequence.',
+  texte: (artist) => `À partir du ${dateNoel(artist.noelDebut || NOEL_DEBUT_DEFAUT, 'fr-FR')}, ce titre est diffusé dans la playlist Noël de Radio Odyssey, jusqu'au 3 janvier 2027, en tant que Découverte : un titre Découverte par heure, en début d'heure, après la séquence de cohérence cardiaque quand il y en a une.`,
+  texteEn: (artist) => `From ${dateNoel(artist.noelDebut || NOEL_DEBUT_DEFAUT, 'en-GB')}, this song is played in the Radio Odyssey Christmas playlist, until 3 January 2027, as a Discovery: one Discovery track every hour, at the top of the hour, after the heart coherence breathing sequence when there is one.`,
 };
 export const noelEnCours = (artist) => Boolean(artist.noel) && new Date() < new Date(`${DIFFUSION_NOEL.fin}T00:00:00+01:00`);
