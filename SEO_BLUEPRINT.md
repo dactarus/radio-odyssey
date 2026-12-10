@@ -518,7 +518,7 @@ Page créée : `/musique-pour-faire-le-menage.html`, ajoutée au cocon Musique &
 
 Relu par Frédéric : « séquence de respiration guidée » (au lieu de « séquence guidée »), rythmes 4/6 et 4/8 cités, description Google « à chaque heure ronde, de 7 h à 23 h » (bornes ajoutées). « Née en 1994 » confirmé. Toujours invisible jusqu'à `RELAX_LANCEE = true`.
 
-*Dernière mise à jour : 2026-11-25, article d'annonce de Relax relu (§155) ; précédemment 2026-07-04, retour sur "musique et ménage" avec validation partenaire (§17).*
+*Dernière mise à jour : 2026-12-10, Radio Global Tune dans « Écouter sur » (§175) ; précédemment 2026-11-25, article d'annonce de Relax relu (§155) ; précédemment 2026-07-04, retour sur "musique et ménage" avec validation partenaire (§17).*
 
 ---
 
@@ -5042,6 +5042,18 @@ Odyssey Relax). ⚠️ **La dérive est générale** : au 2 décembre, **98 page
 (beaucoup de modifications mineures) ; les **83 autres n'ont volontairement pas été touchées** : une date qui ne correspond à aucun changement réel
 ferait perdre sa confiance à Google. Si on veut y remédier, un script qui lit la date git ne vaut que pour les changements de contenu.
 Demande d'indexation de la page faite dans la foulée.
+
+---
+
+## 175. Radio Global Tune dans « Écouter sur » et `SAME_AS` (2026-12-10)
+
+À la demande de Frédéric : l'opérateur de l'application **Radio Global Tune** (iPhone) a intégré les deux stations du groupe et a envoyé les adresses de leurs
+fiches. **Seule la fiche de Radio Odyssey** est ajoutée côté Odyssey (`https://radioglobaltune.com/radio/2743142b-876d-4f93-b9a9-a96dc50575d2`) : pied de page (après
+Skip FM, pages françaises et anglaises, même adresse), `PLATEFORMES` (`'radioglobaltune.com': 'radioglobaltune'`) et `SAME_AS`. Fiche contrôlée le 10 décembre :
+réponse 200, `index, follow`, **elle lit notre flux RadioKing** (même identifiants que le lecteur du site), renvoie vers `radio-odyssey.com`, description « pop, easy
+listening, dance… Paris, France ». **La fiche de Radio Odyssey Relax** (`…/radio/de35dd35-fc19-47ea-9a5d-cdc53484e024`, renvoie vers `relax.radio-odyssey.com`) **n'est
+volontairement pas reprise** : règle « jamais d'URL de Relax dans `SAME_AS` » et aucun lien d'écoute de Relax sur le pied de page d'Odyssey ; elle relève du dépôt de Relax,
+si Frédéric le décide. Le bouton optionnel « Écouter sur Radio Global Tune » proposé par l'opérateur n'a pas été posé : un lien texte suffit, comme pour les autres.
 
 ---
 
