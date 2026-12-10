@@ -1286,7 +1286,13 @@
   </url>
   <url>
     <loc>https://www.radio-odyssey.com/decouvertes-radio-odyssey.html</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.radio-odyssey.com/proposer-sa-musique-radio-odyssey.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1790,7 +1796,7 @@
   </url>
   <url>
     <loc>https://www.radio-odyssey.com/faq-radio-odyssey.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

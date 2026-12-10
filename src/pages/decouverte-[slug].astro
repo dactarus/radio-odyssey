@@ -144,6 +144,8 @@ const faq = [
             <h2>Pourquoi Radio Odyssey soutient {artist.name}</h2>
             <p set:html={artist.why} />
             <p>Retrouvez cet univers musical sur notre page <a href={artist.linkHref} style="color:var(--ro-purple);font-weight:700;">{artist.linkLabel}</a>.</p>
+            {/* Renvoi vers l'appel aux artistes (§175) : ces fiches sont lues par d'autres artistes. */}
+            <p style="margin-bottom:0;font-size:.95em;">Vous êtes artiste ? <a href="/proposer-sa-musique-radio-odyssey.html" style="color:var(--ro-purple);font-weight:700;">Proposez votre titre à Radio Odyssey</a>.</p>
           </div>
 
           <FAQBlock items={faq} idPrefix={`decouverte-${artist.slug}`} />

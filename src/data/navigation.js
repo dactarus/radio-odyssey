@@ -131,6 +131,7 @@ export const NAV_CATEGORIES = [
       { href: '/artistes-diffuses-radio-odyssey.html', bi: 'mic-fill', label: 'Artistes Diffusés', desc: "Madonna, Shakira, Daft Punk... qui passe sur l'antenne" },
       { href: '/styles-musicaux-radio-odyssey.html', bi: 'sliders', label: 'Styles Musicaux', desc: 'Synthpop, dance, pop française, ballades...' },
       { href: '/decouvertes-radio-odyssey.html', bi: 'stars', label: 'Découvertes Radio Odyssey', desc: 'Les artistes émergents soutenus par la radio' },
+      { href: '/proposer-sa-musique-radio-odyssey.html', bi: 'envelope', label: 'Proposer sa Musique', desc: 'Artistes et labels : comment proposer un titre à la radio' },
       { href: '/radio-pop-francaise-en-ligne.html', bi: 'music-note-beamed', label: 'Radio Pop Française', desc: 'La chanson française, entre classiques et voix actuelles' },
       { href: '/radio-dance-electro-en-ligne.html', bi: 'disc', label: 'Radio Dance & Électro', desc: 'De la French Touch à la dance actuelle' },
       { href: '/radio-pop-en-ligne.html', bi: 'mic-fill', label: 'Radio Pop en Ligne', desc: 'Les artistes pop réellement diffusés sur l\'antenne' },

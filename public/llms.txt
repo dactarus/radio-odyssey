@@ -59,6 +59,7 @@ Données de première main, établies à partir de la programmation réelle de l
 - [Artistes diffusés](https://www.radio-odyssey.com/artistes-diffuses-radio-odyssey.html): les artistes qui passent sur l'antenne.
 - [Styles musicaux](https://www.radio-odyssey.com/styles-musicaux-radio-odyssey.html): les familles musicales de la radio.
 - [Découvertes Radio Odyssey](https://www.radio-odyssey.com/decouvertes-radio-odyssey.html): artistes émergents personnellement soutenus par la radio, chacun avec sa fiche ; la playlist Découvertes passe tous les jours à 5 h 30, 10 h 30, 15 h 30 et 20 h 30 (heure de Paris).
+- [Proposer sa musique à Radio Odyssey](https://www.radio-odyssey.com/proposer-sa-musique-radio-odyssey.html): pour les artistes indépendants et les labels — ce que la radio recherche (titres en français ou en anglais, sortis ou inédits), comment proposer un titre par e-mail, diffusion gratuite et fiche Découverte en français et en anglais pour les titres retenus.
 - [Musique et intelligence artificielle](https://www.radio-odyssey.com/musique-et-intelligence-artificielle-radio-odyssey.html): ce que Radio Odyssey diffuse comme titres faits avec l'IA, ses règles, ses raisons et ce qu'elle ne peut pas garantir.
 
 ## Les Coulisses

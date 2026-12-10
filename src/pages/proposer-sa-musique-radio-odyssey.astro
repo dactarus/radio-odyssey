@@ -1,0 +1,160 @@
+---
+import Icon from '../components/Icon.astro';
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import Sidebar from '../components/Sidebar.astro';
+import FAQBlock from '../components/FAQBlock.astro';
+import RelatedPages from '../components/RelatedPages.astro';
+import { DISCOVERIES, HEURES_DECOUVERTES_TEXTE } from '../data/discoveries.js';
+
+// Page d'appel aux artistes (§175) : texte validé par Frédéric le 10 décembre 2026.
+// Le nombre d'artistes accueillis et les horaires sont lus dans les données ;
+// « plus de 150 » propositions est écrit à la main (chiffre donné par Frédéric) :
+// à relever quand il aura nettement grossi.
+const nbDecouvertes = DISCOVERIES.length;
+
+const faq = [
+  {
+    q: 'Faut-il payer pour être diffusé sur Radio Odyssey ?',
+    a: "Non. L'écoute des propositions et la diffusion sont gratuites.",
+  },
+  {
+    q: 'Faut-il être déjà connu ?',
+    a: "Non. Le nombre d'abonnés ou d'écoutes n'entre pas en compte : seule compte la place que le titre peut trouver à l'antenne.",
+  },
+  {
+    q: 'Quels styles de musique sont diffusés ?',
+    a: 'Une musique positive : pop, dance, électro, soul, R&B, chanson, entraînante ou plus douce selon les moments de la journée.',
+  },
+  {
+    q: "Mon titre a été fait avec l'intelligence artificielle : puis-je le proposer ?",
+    a: "Oui, en le disant. Radio Odyssey retient parfois des projets conçus avec l'IA quand il y a une vraie démarche artistique, et l'indique toujours sur la fiche et à l'antenne.",
+  },
+  {
+    q: 'Dans quelle langue le titre doit-il être chanté ?',
+    a: 'En français ou en anglais.',
+  },
+  {
+    q: "Peut-on proposer un titre qui n'est pas encore sorti ?",
+    a: 'Oui : un titre déjà disponible sur les plateformes comme un inédit peut être proposé.',
+  },
+  {
+    q: 'À quelle heure passent les Découvertes ?',
+    a: `Tous les jours à ${HEURES_DECOUVERTES_TEXTE}, heure de Paris.`,
+  },
+];
+const lien = 'color:var(--ro-purple);font-weight:700;';
+---
+<Layout
+  lang="fr"
+  title="Proposer sa musique à une web radio — Radio Odyssey"
+  description="Artiste indépendant ou label ? Radio Odyssey écoute chaque titre proposé et diffuse gratuitement ceux qu'elle retient, avec une fiche en français et en anglais."
+  articleDatePublished="2026-12-10"
+>
+  <PageHero
+    gradientFrom="#FF9A3C"
+    gradientTo="#7B2FBE"
+    homeLabel="🏠 Accueil"
+    breadcrumbCurrent="Proposer sa musique"
+    title="Proposer sa musique à Radio Odyssey"
+    text="Artistes indépendants, labels, attachés de presse : voici comment faire entendre un titre sur Radio Odyssey, ce que la radio recherche et ce qu'elle offre aux artistes qu'elle retient."
+  >
+    <Fragment slot="icon">
+      <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="12" width="32" height="24" rx="3" stroke="white" stroke-width="2.2"/><path d="M8 15L24 27L40 15" stroke="white" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    </Fragment>
+  </PageHero>
+
+  <main class="ro-section" data-pagefind-body>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-8">
+
+          <div class="content-card">
+            <h2>Une web radio qui écoute les artistes indépendants</h2>
+            <p>Radio Odyssey est une web radio associative, gratuite et sans publicité, née dans le Pas-de-Calais en 1994 et relancée sur Internet en 2025. Plus de 150 titres lui ont déjà été proposés par des artistes indépendants, des labels et des attachés de presse, de France et du monde entier. Chaque proposition est écoutée.</p>
+            <p style="margin-bottom:0;">Celles qui correspondent à la couleur de l'antenne rejoignent la playlist Découvertes. {nbDecouvertes} artistes y ont déjà été accueillis, de la France à la Corée du Sud, en passant par le Japon, les États-Unis, la Pologne ou le Congo : ils sont présentés sur la page <a href="/decouvertes-radio-odyssey.html" style={lien}>Découvertes Radio Odyssey</a>.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>Ce que Radio Odyssey recherche</h2>
+            <p>Radio Odyssey, « La Positive Radio », diffuse une musique qui donne de l'élan, entraînante ou plus douce selon les moments de la journée. Pop, dance, électro, soul, R&amp;B, chanson : le style compte moins que l'énergie et la qualité de la production.</p>
+            <p>Le nombre d'abonnés ou d'écoutes déjà acquis n'entre pas en compte. Un premier single a autant de chances qu'un artiste installé, du moment qu'il trouve sa place à l'antenne. Les titres retenus sont chantés en français ou en anglais. Ils peuvent être déjà sortis ou encore inédits.</p>
+            <p style="margin-bottom:0;">Pour vous faire une idée de la couleur de l'antenne : <a href="/styles-musicaux-radio-odyssey.html" style={lien}>les styles musicaux de Radio Odyssey</a>.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>Ce que reçoit un artiste retenu</h2>
+            <ul>
+              <li><strong>Une diffusion gratuite</strong> dans la playlist Découvertes, qui passe tous les jours à {HEURES_DECOUVERTES_TEXTE} (heure de Paris).</li>
+              <li><strong>Une fiche Découverte en français et en anglais</strong> : portrait, titre diffusé, pochette, et ce qui a retenu l'attention de la radio. Une page à partager, que les moteurs de recherche peuvent trouver.</li>
+              <li><strong>Une place sur la page Découvertes</strong> et, pour les plus récents, sur la page d'accueil.</li>
+            </ul>
+            <p>Radio Odyssey ne demande aucun paiement, ni pour écouter une proposition, ni pour la diffuser.</p>
+            <p style="margin-bottom:0;">Et quand votre titre passe à l'antenne, n'hésitez pas à le partager sur vos réseaux sociaux : c'est le meilleur moyen de faire découvrir la radio à votre public, et votre musique au sien.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>Comment proposer un titre</h2>
+            <p>Envoyez un e-mail à <a href="mailto:odysseylaradio@gmail.com" style={lien}>odysseylaradio@gmail.com</a> avec :</p>
+            <ul>
+              <li>votre nom d'artiste et le titre proposé ;</li>
+              <li>un lien d'écoute ou un fichier MP3 de bonne qualité ;</li>
+              <li>quelques lignes de présentation, ou un dossier de presse ;</li>
+              <li>une photo et la pochette, si vous en avez ;</li>
+              <li>vos liens (site, réseaux, plateformes d'écoute) ;</li>
+              <li>son code ISRC, si le titre en a un : il sert à la déclaration des droits.</li>
+            </ul>
+            <p>Si le titre est retenu, Radio Odyssey vous demandera de confirmer par écrit trois points avant toute diffusion :</p>
+            <ol style="margin-bottom:0;">
+              <li>que vous détenez les droits nécessaires sur le titre (composition, paroles, enregistrement, voix) ;</li>
+              <li>que vous autorisez Radio Odyssey à le diffuser gratuitement et à le présenter sur son site ;</li>
+              <li>si l'intelligence artificielle a servi à le créer, et pour quoi : la musique, les voix, les paroles.</li>
+            </ol>
+          </div>
+
+          <div class="content-card">
+            <h2>Et si mon titre est fait avec l'intelligence artificielle ?</h2>
+            <p>Radio Odyssey privilégie les artistes réels, mais n'écarte pas par principe un projet conçu avec l'IA, quand il y a une vraie démarche artistique derrière. Elle le dit toujours : la fiche précise la part de l'IA, et le nom de l'artiste est suivi de la mention « (IA) » à l'antenne.</p>
+            <p style="margin-bottom:0;"><a href="/musique-et-intelligence-artificielle-radio-odyssey.html" style={lien}>Musique et intelligence artificielle : la démarche de Radio Odyssey →</a></p>
+          </div>
+
+          <div class="content-card">
+            <h2>Combien de temps pour une réponse ?</h2>
+            <p style="margin-bottom:0;">Quand un titre est retenu, Radio Odyssey répond en général sous deux semaines. Elle ne peut pas répondre à chaque proposition : sans réponse au bout d'un mois, le titre n'a pas été retenu cette fois-ci. N'hésitez pas à en proposer un autre plus tard.</p>
+          </div>
+
+          <FAQBlock items={faq} idPrefix="proposer-musique" />
+
+          <RelatedPages
+            alsoLike={[
+              { href: '/decouvertes-radio-odyssey.html', label: 'Découvertes Radio Odyssey', desc: 'Les artistes émergents soutenus par la radio' },
+              { href: '/comment-radio-odyssey-choisit-sa-musique.html', label: 'Comment Radio Odyssey Choisit sa Musique', desc: 'Les coulisses de la programmation' },
+              { href: '/musique-et-intelligence-artificielle-radio-odyssey.html', label: 'Musique et Intelligence Artificielle', desc: 'Ce que nous diffusons, et nos règles' },
+            ]}
+            associated={[
+              { href: '/styles-musicaux-radio-odyssey.html', label: 'Tous les styles musicaux' },
+              { href: '/artistes-diffuses-radio-odyssey.html', label: 'Tous les artistes diffusés' },
+              { href: '/histoire-de-radio-odyssey.html', label: "L'histoire de Radio Odyssey" },
+            ]}
+          />
+
+          <div class="page-cta-bar">
+            <h3>Écoutez la radio à laquelle vous proposez votre musique</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1rem;">
+              <a href="#" onclick="roPlayNow(event)" class="btn-hero">
+                <Icon name="broadcast-pin" /> Écouter Radio Odyssey
+              </a>
+              <a href="mailto:odysseylaradio@gmail.com" class="btn-hero-ghost">
+                <Icon name="envelope" /> Proposer un titre
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-lg-4">
+          <Sidebar />
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>
