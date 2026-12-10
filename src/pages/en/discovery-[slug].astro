@@ -157,6 +157,8 @@ const faq = [
             <h2>Why Radio Odyssey supports {artist.name}</h2>
             <p set:html={en.why} />
             <p>More of this on our <a href={en.linkHref} style="color:var(--ro-purple);font-weight:700;">{en.linkLabel}</a> page.</p>
+            {/* Renvoi vers l'appel aux artistes (§176), comme sur les fiches françaises. */}
+            <p style="margin-bottom:0;font-size:.95em;">Are you an artist? <a href="/en/submit-your-music-to-radio-odyssey.html" style="color:var(--ro-purple);font-weight:700;">Submit your track to Radio Odyssey</a>.</p>
           </div>
 
           <FAQBlock items={faq} idPrefix={`en-discovery-${artist.slug}`} lang="en" />

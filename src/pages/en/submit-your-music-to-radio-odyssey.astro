@@ -1,0 +1,163 @@
+---
+import Icon from '../../components/Icon.astro';
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import FAQBlock from '../../components/FAQBlock.astro';
+import RelatedPages from '../../components/RelatedPages.astro';
+import { DISCOVERIES, HEURES_DECOUVERTES_TEXTE_EN } from '../../data/discoveries.js';
+
+// Jumelle anglaise de `proposer-sa-musique-radio-odyssey.astro` (§176), texte
+// validé par Frédéric le 10 décembre 2026. Comme côté français, « more than 150 »
+// est écrit à la main ; le nombre d'artistes accueillis est lu dans les données.
+// Toutes les fiches n'ont pas de version anglaise : d'où « Many of them ».
+const nbDecouvertes = DISCOVERIES.length;
+
+const faq = [
+  {
+    q: 'Do I have to pay to be played on Radio Odyssey?',
+    a: 'No. Listening to submissions and playing them are free.',
+  },
+  {
+    q: 'Do I need to be well known already?',
+    a: 'No. Follower counts and streaming numbers play no part: all that matters is whether the track fits on air.',
+  },
+  {
+    q: 'What kind of music do you play?',
+    a: 'Positive music: pop, dance, electro, soul, R&B, French chanson, upbeat or gentler depending on the time of day.',
+  },
+  {
+    q: 'My track was made with artificial intelligence: can I submit it?',
+    a: "Yes, as long as you say so. Radio Odyssey sometimes selects projects made with AI when there is a genuine artistic approach, and always flags it on the artist's page and on air.",
+  },
+  {
+    q: 'What language should the track be sung in?',
+    a: 'English or French.',
+  },
+  {
+    q: "Can I submit a track that hasn't been released yet?",
+    a: 'Yes: a track already out on streaming platforms and an unreleased one can both be submitted.',
+  },
+  {
+    q: 'What time are the Discoveries played?',
+    a: `Every day at ${HEURES_DECOUVERTES_TEXTE_EN}, Paris time.`,
+  },
+];
+const lien = 'color:var(--ro-purple);font-weight:700;';
+---
+<Layout
+  lang="en"
+  altLangs={{ fr: '/proposer-sa-musique-radio-odyssey.html', en: '/en/submit-your-music-to-radio-odyssey.html' }}
+  title="Submit Your Music to a Web Radio — Radio Odyssey"
+  description="Independent artist or label? Radio Odyssey listens to every track submitted and plays the ones it selects for free, with an artist page in English and French."
+  articleDatePublished="2026-12-10"
+>
+  <PageHero
+    gradientFrom="#FF9A3C"
+    gradientTo="#7B2FBE"
+    homeLabel="🏠 Home"
+    homeHref="/en.html"
+    breadcrumbCurrent="Submit your music"
+    title="Submit Your Music to Radio Odyssey"
+    text="Independent artists, labels, music PR: here is how to get a track heard on Radio Odyssey, what the station is looking for, and what it offers the artists it selects."
+  >
+    <Fragment slot="icon">
+      <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="12" width="32" height="24" rx="3" stroke="white" stroke-width="2.2"/><path d="M8 15L24 27L40 15" stroke="white" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    </Fragment>
+  </PageHero>
+
+  <main class="ro-section" data-pagefind-body>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-8">
+
+          <div class="content-card">
+            <h2>A web radio that listens to independent artists</h2>
+            <p>Radio Odyssey is a free, ad-free, non-profit web radio, founded in northern France in 1994 and relaunched online in 2025. More than 150 tracks have already been submitted to it by independent artists, labels and music PR agents, from France and around the world. Every submission is listened to.</p>
+            <p style="margin-bottom:0;">The ones that suit the station's sound join the Discoveries playlist. {nbDecouvertes} artists have been welcomed so far, from France to South Korea, by way of Japan, the United States, Poland and Congo. Many of them are featured on <a href="/en/discoveries.html" style={lien}>Radio Odyssey Discoveries</a>.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>What Radio Odyssey is looking for</h2>
+            <p>Radio Odyssey, "La Positive Radio", plays music that lifts you up, upbeat or gentler depending on the time of day. Pop, dance, electro, soul, R&amp;B, French chanson: the genre matters less than the energy and the quality of the production.</p>
+            <p>Follower counts and streaming numbers play no part. A debut single stands as good a chance as an established artist, as long as it fits on air. The tracks we select are sung in English or French. They can be already released or still unreleased.</p>
+            <p style="margin-bottom:0;">To get a feel for the station's sound: <a href="/en/feel-good-music-radio.html" style={lien}>feel-good music on Radio Odyssey</a>.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>What a selected artist gets</h2>
+            <ul>
+              <li><strong>Free airplay</strong> in the Discoveries playlist, every day at {HEURES_DECOUVERTES_TEXTE_EN} (Paris time).</li>
+              <li><strong>A Discovery page in English and French</strong>: portrait, the track on air, cover art, and what caught the station's attention. A page to share, which search engines can find.</li>
+              <li><strong>A place on the Discoveries page</strong> and, for the most recent ones, on the home page.</li>
+            </ul>
+            <p>Radio Odyssey asks for no payment, neither to listen to a submission nor to play it.</p>
+            <p style="margin-bottom:0;">And when your track is on air, feel free to share it on your social media: it is the best way to introduce the station to your audience, and your music to ours.</p>
+          </div>
+
+          <div class="content-card">
+            <h2>How to submit a track</h2>
+            <p>Send an email to <a href="mailto:odysseylaradio@gmail.com" style={lien}>odysseylaradio@gmail.com</a> with:</p>
+            <ul>
+              <li>your artist name and the track you are submitting;</li>
+              <li>a streaming link or a good-quality MP3 file;</li>
+              <li>a few lines about you, or a press kit;</li>
+              <li>a photo and the cover art, if you have them;</li>
+              <li>your links (website, social media, streaming platforms);</li>
+              <li>the track's ISRC code, if it has one: it is used to declare the rights.</li>
+            </ul>
+            <p>If the track is selected, Radio Odyssey will ask you to confirm three points in writing before it goes on air:</p>
+            <ol style="margin-bottom:0;">
+              <li>that you hold the necessary rights to the track (composition, lyrics, recording, vocals);</li>
+              <li>that you allow Radio Odyssey to play it free of charge and to feature it on its website;</li>
+              <li>whether artificial intelligence was used to create it, and for what: the music, the vocals, the lyrics.</li>
+            </ol>
+          </div>
+
+          <div class="content-card">
+            <h2>What if my track was made with artificial intelligence?</h2>
+            <p>Radio Odyssey favours real artists, but does not rule out on principle a project made with AI, when there is a genuine artistic approach behind it. It always says so: the artist's page details the part played by AI, and the artist's name is followed by the mention "(IA)" — the French abbreviation for AI — on air.</p>
+            <p style="margin-bottom:0;"><a href="/en/ai-music-on-radio-odyssey.html" style={lien}>AI music: how Radio Odyssey handles it →</a></p>
+          </div>
+
+          <div class="content-card">
+            <h2>How long before I hear back?</h2>
+            <p style="margin-bottom:0;">When a track is selected, Radio Odyssey usually replies within two weeks. It cannot reply to every submission: if you have not heard back after a month, the track was not selected this time. Feel free to submit another one later.</p>
+          </div>
+
+          <FAQBlock items={faq} idPrefix="en-submit-music" lang="en" />
+
+          <RelatedPages
+            lang="en"
+            alsoLike={[
+              { href: '/en/discoveries.html', label: 'Radio Odyssey Discoveries', desc: 'The emerging artists we choose to support' },
+              { href: '/en/ai-music-on-radio-odyssey.html', label: 'AI Music on Radio Odyssey', desc: 'What we play, and our rules' },
+              { href: '/en/what-makes-radio-odyssey-different.html', label: 'What Makes Radio Odyssey Different', desc: 'The station in a few words' },
+            ]}
+            associated={[
+              { href: '/en/artists-on-radio-odyssey.html', label: 'All artists we play' },
+              { href: '/en/the-story-of-radio-odyssey.html', label: 'The story of Radio Odyssey' },
+              { href: '/en/radio-odyssey-faq.html', label: 'Radio Odyssey FAQ' },
+            ]}
+          />
+
+          <div class="page-cta-bar">
+            <h3>Listen to the station you're submitting your music to</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1rem;">
+              <a href="#" onclick="roPlayNow(event)" class="btn-hero">
+                <Icon name="broadcast-pin" /> Listen to Radio Odyssey
+              </a>
+              <a href="mailto:odysseylaradio@gmail.com" class="btn-hero-ghost">
+                <Icon name="envelope" /> Submit a track
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-lg-4">
+          <Sidebar lang="en" />
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>
