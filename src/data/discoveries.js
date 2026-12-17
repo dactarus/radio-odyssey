@@ -724,6 +724,36 @@ const FICHES = [
     linkHref: '/radio-pop-en-ligne.html',
     linkLabel: 'radio pop en ligne',
   },
+  {
+    slug: 'average-friends',
+    name: 'Average Friends',
+    genre: 'Indie pop',
+    origin: 'États-Unis (Californie)',
+    active: true,
+    since: 'décembre 2026', // playlist Découvertes à partir du 18 décembre 2026 (Frédéric)
+    // Faits : dossier de presse du groupe (« Issue 01, Fall 2026 ») et mail du manager
+    // (confirmations écrites : droits, autorisation, aucune IA) ; vérifié sur Apple
+    // Music (sortie le 25 mai 2026, 2 min 54) et sur le programme de Goldenvoice
+    // (première partie de The Cab au Fonda Theatre, 1er juin 2026). Les deux noms de
+    // tournée diffèrent selon la source : aucun n'est cité (§177).
+    // Photo : extraite du dossier de presse (Joel Verges, Fonda Theatre).
+    scarcity: 'quasi-absente',
+    tracks: ['U Know I Luv U'],
+    photo: '/assets/images/decouvertes/average-friends-photo.webp',
+    photoAlt: 'Les sept membres du collectif Average Friends au Fonda Theatre de Hollywood',
+    cover: '/assets/images/decouvertes/average-friends-u-know-i-luv-u-pochette.webp',
+    coverAlt: "Pochette de « U Know I Luv U » d'Average Friends : sur fond rose, un personnage dessiné en costume, un grand cœur rouge à la place de la tête",
+    facts: [
+      "Average Friends est un collectif indie pop de Ventura et de Los Angeles, en Californie : pas une formation figée, mais un groupe d’amis qui s’agrandit au fil des morceaux — sept membres à l’automne 2026.",
+      "« U Know I Luv U » est sorti le 25 mai 2026 et dure 2 min 54.",
+      "Le 1er juin 2026, le collectif a assuré la première partie de The Cab au Fonda Theatre, à Hollywood.",
+      "Le groupe a confirmé par écrit à Radio Odyssey détenir 100 % des droits sur le titre (composition, paroles, enregistrement, chant) et n’avoir eu recours à aucun outil d’IA : voix, instruments et production sont humains.",
+    ],
+    portrait: "Average Friends n'est pas un groupe comme les autres : c'est un collectif indie pop né entre Ventura et Los Angeles, en Californie, dont la formation ne cesse de s'agrandir. À l'automne 2026, ils sont sept : George Kosturos, Brandt Johnson, Ian Mellencamp, Eric Unger, Kyle Buckly, Nic Luken et Ava Bella Briscoe — et la liste, disent-ils, reste ouverte. Leurs influences vont des Red Hot Chili Peppers à Coldplay, en passant par Tame Impala, Djo et Death Cab for Cutie ; ce qui les rassemble, c'est la pop : des refrains et des mélodies faits pour être partagés. Leur single « U Know I Luv U » est sorti le 25 mai 2026, avec une pochette dessinée : un personnage en costume, un grand cœur rouge à la place de la tête. Quelques jours plus tard, le 1er juin, le collectif ouvrait pour The Cab au Fonda Theatre de Hollywood, puis jouait au Molly Malone's de Los Angeles en août. Le groupe nous a confirmé par écrit détenir tous les droits sur le titre et n'avoir utilisé aucune intelligence artificielle : les voix, les instruments et la production sont humains. Nous avons pu vérifier sur Apple Music la sortie du titre et sa durée (2 min 54), et sur le programme de l'organisateur Goldenvoice leur passage au Fonda Theatre. Radio Odyssey les accueille dans sa playlist Découvertes à partir du 18 décembre 2026 avec « U Know I Luv U ».",
+    why: "Un collectif d'amis plutôt qu'un groupe figé, des refrains faits pour être chantés ensemble, et une chanson qui dit simplement « je t'aime » : « U Know I Luv U » a exactement la légèreté positive que Radio Odyssey aime faire découvrir. Une petite dose de soleil californien, au cœur de l'hiver.",
+    linkHref: '/radio-pop-en-ligne.html',
+    linkLabel: 'radio pop en ligne',
+  },
 ];
 
 // Le build de production ignore les fiches en brouillon (voir l'en-tête).

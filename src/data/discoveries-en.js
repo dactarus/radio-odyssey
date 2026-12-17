@@ -459,6 +459,23 @@ export const DISCOVERIES_EN = {
     linkHref: '/en/feel-good-music-radio.html',
     linkLabel: 'feel-good music radio',
   },
+  'average-friends': {
+    genre: 'Indie pop',
+    origin: 'United States (California)',
+    since: 'December 2026',
+    photoAlt: 'The seven members of the Average Friends collective at the Fonda Theatre in Hollywood',
+    coverAlt: 'Cover of "U Know I Luv U" by Average Friends: on a pink background, a drawn figure in a suit, with a big red heart for a head',
+    facts: [
+      "Average Friends is an indie pop collective from Ventura and Los Angeles, California: not a fixed line-up but a group of friends that grows from song to song — seven members as of autumn 2026.",
+      "\"U Know I Luv U\" was released on 25 May 2026 and runs 2 min 54.",
+      "On 1 June 2026, the collective opened for The Cab at the Fonda Theatre in Hollywood.",
+      "The band confirmed in writing to Radio Odyssey that they hold 100% of the rights to the track (composition, lyrics, recording, vocals) and used no AI tools: vocals, instruments and production are all human.",
+    ],
+    portrait: "Average Friends is no ordinary band: it is an indie pop collective from between Ventura and Los Angeles, California, whose line-up keeps growing. As of autumn 2026 there are seven of them: George Kosturos, Brandt Johnson, Ian Mellencamp, Eric Unger, Kyle Buckly, Nic Luken and Ava Bella Briscoe — and the list, they say, stays open. Their influences range from the Red Hot Chili Peppers to Coldplay, by way of Tame Impala, Djo and Death Cab for Cutie; what brings them together is pop: hooks and melodies made to be shared. Their single \"U Know I Luv U\" was released on 25 May 2026, with a drawn cover: a figure in a suit, with a big red heart for a head. A few days later, on 1 June, the collective opened for The Cab at the Fonda Theatre in Hollywood, then played Molly Malone's in Los Angeles in August. The band confirmed to us in writing that they hold all rights to the track and used no artificial intelligence: the vocals, instruments and production are all human. We were able to check on Apple Music the track's release and its length (2 min 54), and on the promoter Goldenvoice's listings their show at the Fonda Theatre. Radio Odyssey welcomes them in its Discoveries playlist from 18 December 2026 with \"U Know I Luv U\".",
+    why: "A collective of friends rather than a fixed band, choruses made to be sung together, and a song that simply says \"I love you\": \"U Know I Luv U\" has exactly the positive lightness Radio Odyssey loves to share. A little dose of Californian sunshine, in the middle of winter.",
+    linkHref: '/en/feel-good-music-radio.html',
+    linkLabel: 'feel-good music radio',
+  },
 };
 
 // Les fiches en brouillon de `discoveries.js` (§156) n'ont pas de page anglaise
