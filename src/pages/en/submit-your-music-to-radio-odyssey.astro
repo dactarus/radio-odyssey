@@ -8,10 +8,12 @@ import RelatedPages from '../../components/RelatedPages.astro';
 import { DISCOVERIES, HEURES_DECOUVERTES_TEXTE_EN } from '../../data/discoveries.js';
 
 // Jumelle anglaise de `proposer-sa-musique-radio-odyssey.astro` (§176), texte
-// validé par Frédéric le 10 décembre 2026. Comme côté français, « more than 150 »
-// est écrit à la main ; le nombre d'artistes accueillis est lu dans les données.
+// validé par Frédéric le 10 décembre 2026. Comme côté français, « several hundred »
+// est écrit à la main (§178) ; le nombre d'artistes accueillis est lu dans les données.
+// Propositions par le formulaire Tally (§178), l'e-mail reste écouté.
 // Toutes les fiches n'ont pas de version anglaise : d'où « Many of them ».
 const nbDecouvertes = DISCOVERIES.length;
+const FORMULAIRE = 'https://tally.so/r/X5GRQd';
 
 const faq = [
   {
@@ -37,6 +39,10 @@ const faq = [
   {
     q: "Can I submit a track that hasn't been released yet?",
     a: 'Yes: a track already out on streaming platforms and an unreleased one can both be submitted.',
+  },
+  {
+    q: 'Can I still submit a track by email?',
+    a: "Yes, to <a href='mailto:odysseylaradio@gmail.com' style='color:var(--ro-purple);font-weight:700;'>odysseylaradio@gmail.com</a>. But the form is quicker for us to handle: it gathers everything the station needs to listen to a track in one go.",
   },
   {
     q: 'What time are the Discoveries played?',
@@ -73,7 +79,7 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
 
           <div class="content-card">
             <h2>A web radio that listens to independent artists</h2>
-            <p>Radio Odyssey is a free, ad-free, non-profit web radio, founded in northern France in 1994 and relaunched online in 2025. More than 150 tracks have already been submitted to it by independent artists, labels and music PR agents, from France and around the world. Every submission is listened to.</p>
+            <p>Radio Odyssey is a free, ad-free, non-profit web radio, founded in northern France in 1994 and relaunched online in 2025. Several hundred tracks have already been submitted to it by independent artists, labels and music PR agents, from France and around the world. Every submission is listened to.</p>
             <p style="margin-bottom:0;">The ones that suit the station's sound join the Discoveries playlist. {nbDecouvertes} artists have been welcomed so far, from France to South Korea, by way of Japan, the United States, Poland and Congo. Many of them are featured on <a href="/en/discoveries.html" style={lien}>Radio Odyssey Discoveries</a>.</p>
           </div>
 
@@ -97,21 +103,22 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
 
           <div class="content-card">
             <h2>How to submit a track</h2>
-            <p>Send an email to <a href="mailto:odysseylaradio@gmail.com" style={lien}>odysseylaradio@gmail.com</a> with:</p>
+            <p>Fill in the <a href={FORMULAIRE} target="_blank" rel="noopener" style={lien}>submission form</a>: it only takes a few minutes. You can upload your MP3 directly (10 MB maximum) or give a streaming link. One track per submission.</p>
+            <p>The form asks for:</p>
             <ul>
-              <li>your artist name and the track you are submitting;</li>
-              <li>a streaming link or a good-quality MP3 file;</li>
-              <li>a few lines about you, or a press kit;</li>
-              <li>a photo and the cover art, if you have them;</li>
-              <li>your links (website, social media, streaming platforms);</li>
-              <li>the track's ISRC code, if it has one: it is used to declare the rights.</li>
+              <li>your artist name, your email and the track you are submitting;</li>
+              <li>the MP3 or a streaming link;</li>
+              <li>the style, the language of the lyrics, and whether they are explicit;</li>
+              <li>the track's ISRC code, if it has one: it is used to declare the rights;</li>
+              <li>and, if you like, a few lines about you, your links and the cover art.</li>
             </ul>
-            <p>If the track is selected, Radio Odyssey will ask you to confirm three points in writing before it goes on air:</p>
-            <ol style="margin-bottom:0;">
+            <p>Before you send it, it also asks you to confirm three points:</p>
+            <ol>
               <li>that you hold the necessary rights to the track (composition, lyrics, recording, vocals);</li>
               <li>that you allow Radio Odyssey to play it free of charge and to feature it on its website;</li>
               <li>whether artificial intelligence was used to create it, and for what: the music, the vocals, the lyrics.</li>
             </ol>
+            <p style="margin-bottom:0;"><a href={FORMULAIRE} target="_blank" rel="noopener" class="btn-ro"><Icon name="envelope" /> Submit a track</a></p>
           </div>
 
           <div class="content-card">
@@ -147,7 +154,7 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
               <a href="#" onclick="roPlayNow(event)" class="btn-hero">
                 <Icon name="broadcast-pin" /> Listen to Radio Odyssey
               </a>
-              <a href="mailto:odysseylaradio@gmail.com" class="btn-hero-ghost">
+              <a href={FORMULAIRE} target="_blank" rel="noopener" class="btn-hero-ghost">
                 <Icon name="envelope" /> Submit a track
               </a>
             </div>

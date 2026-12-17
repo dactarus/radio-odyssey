@@ -9,9 +9,11 @@ import { DISCOVERIES, HEURES_DECOUVERTES_TEXTE } from '../data/discoveries.js';
 
 // Page d'appel aux artistes (§175) : texte validé par Frédéric le 10 décembre 2026.
 // Le nombre d'artistes accueillis et les horaires sont lus dans les données ;
-// « plus de 150 » propositions est écrit à la main (chiffre donné par Frédéric) :
-// à relever quand il aura nettement grossi.
+// « plusieurs centaines » de propositions est écrit à la main (§178 : environ
+// cinquante par jour en décembre 2026). Les propositions passent par un
+// formulaire Tally (§178), mais l'e-mail reste écouté (choix de Frédéric).
 const nbDecouvertes = DISCOVERIES.length;
+const FORMULAIRE = 'https://tally.so/r/X5GRQd';
 
 const faq = [
   {
@@ -37,6 +39,10 @@ const faq = [
   {
     q: "Peut-on proposer un titre qui n'est pas encore sorti ?",
     a: 'Oui : un titre déjà disponible sur les plateformes comme un inédit peut être proposé.',
+  },
+  {
+    q: 'Peut-on encore proposer un titre par e-mail ?',
+    a: "Oui, à <a href='mailto:odysseylaradio@gmail.com' style='color:var(--ro-purple);font-weight:700;'>odysseylaradio@gmail.com</a>. Mais le formulaire est plus rapide à traiter : il rassemble en une fois tout ce dont la radio a besoin pour écouter un titre.",
   },
   {
     q: 'À quelle heure passent les Découvertes ?',
@@ -72,7 +78,7 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
 
           <div class="content-card">
             <h2>Une web radio qui écoute les artistes indépendants</h2>
-            <p>Radio Odyssey est une web radio associative, gratuite et sans publicité, née dans le Pas-de-Calais en 1994 et relancée sur Internet en 2025. Plus de 150 titres lui ont déjà été proposés par des artistes indépendants, des labels et des attachés de presse, de France et du monde entier. Chaque proposition est écoutée.</p>
+            <p>Radio Odyssey est une web radio associative, gratuite et sans publicité, née dans le Pas-de-Calais en 1994 et relancée sur Internet en 2025. Plusieurs centaines de titres lui ont déjà été proposés par des artistes indépendants, des labels et des attachés de presse, de France et du monde entier. Chaque proposition est écoutée.</p>
             <p style="margin-bottom:0;">Celles qui correspondent à la couleur de l'antenne rejoignent la playlist Découvertes. {nbDecouvertes} artistes y ont déjà été accueillis, de la France à la Corée du Sud, en passant par le Japon, les États-Unis, la Pologne ou le Congo : ils sont présentés sur la page <a href="/decouvertes-radio-odyssey.html" style={lien}>Découvertes Radio Odyssey</a>.</p>
           </div>
 
@@ -96,21 +102,22 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
 
           <div class="content-card">
             <h2>Comment proposer un titre</h2>
-            <p>Envoyez un e-mail à <a href="mailto:odysseylaradio@gmail.com" style={lien}>odysseylaradio@gmail.com</a> avec :</p>
+            <p>Remplissez le <a href={FORMULAIRE} target="_blank" rel="noopener" style={lien}>formulaire de proposition</a> : il ne prend que quelques minutes. Vous pouvez y déposer directement votre MP3 (10 Mo maximum) ou donner un lien d'écoute. Un titre par envoi.</p>
+            <p>Le formulaire vous demande :</p>
             <ul>
-              <li>votre nom d'artiste et le titre proposé ;</li>
-              <li>un lien d'écoute ou un fichier MP3 de bonne qualité ;</li>
-              <li>quelques lignes de présentation, ou un dossier de presse ;</li>
-              <li>une photo et la pochette, si vous en avez ;</li>
-              <li>vos liens (site, réseaux, plateformes d'écoute) ;</li>
-              <li>son code ISRC, si le titre en a un : il sert à la déclaration des droits.</li>
+              <li>votre nom d'artiste, votre e-mail et le titre proposé ;</li>
+              <li>le MP3 ou un lien d'écoute ;</li>
+              <li>le style, la langue des paroles, et si elles sont explicites ;</li>
+              <li>son code ISRC, si le titre en a un : il sert à la déclaration des droits ;</li>
+              <li>et, si vous le souhaitez, quelques lignes de présentation, vos liens et la pochette.</li>
             </ul>
-            <p>Si le titre est retenu, Radio Odyssey vous demandera de confirmer par écrit trois points avant toute diffusion :</p>
-            <ol style="margin-bottom:0;">
+            <p>Avant l'envoi, il vous demande aussi de confirmer trois points :</p>
+            <ol>
               <li>que vous détenez les droits nécessaires sur le titre (composition, paroles, enregistrement, voix) ;</li>
               <li>que vous autorisez Radio Odyssey à le diffuser gratuitement et à le présenter sur son site ;</li>
               <li>si l'intelligence artificielle a servi à le créer, et pour quoi : la musique, les voix, les paroles.</li>
             </ol>
+            <p style="margin-bottom:0;"><a href={FORMULAIRE} target="_blank" rel="noopener" class="btn-ro"><Icon name="envelope" /> Proposer un titre</a></p>
           </div>
 
           <div class="content-card">
@@ -145,7 +152,7 @@ const lien = 'color:var(--ro-purple);font-weight:700;';
               <a href="#" onclick="roPlayNow(event)" class="btn-hero">
                 <Icon name="broadcast-pin" /> Écouter Radio Odyssey
               </a>
-              <a href="mailto:odysseylaradio@gmail.com" class="btn-hero-ghost">
+              <a href={FORMULAIRE} target="_blank" rel="noopener" class="btn-hero-ghost">
                 <Icon name="envelope" /> Proposer un titre
               </a>
             </div>
